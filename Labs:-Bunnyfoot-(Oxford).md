@@ -47,6 +47,7 @@ Area for refreshments including fridge and coffee/ tea facilities
 * Our extensive database spans the United Kingdom including concentration in London, Oxford, Shef eld, Reading.
 * Bunny eld have more than 7 years experience and have the repeat client track record to prove it.
 * Boasts a 99.9% attendance rate of participants. In the highly unlikely event a participant fails to show, you will not pay for them.
+
 ### Discounts 
 
 ### Other information

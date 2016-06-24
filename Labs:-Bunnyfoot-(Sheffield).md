@@ -1,4 +1,4 @@
-# Bunnyfoot - London
+# Bunnyfoot - Sheffield
 Correspondance from: [Jenan Bala](mailto:jenan@bunnyfoot.com)
 ### Location
 Electric Works, Sheffield Digital Campus S1 2BJ

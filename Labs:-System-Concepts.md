@@ -1,7 +1,7 @@
 #System Concepts
 Correspondance from: [Amanda Owen](mailto:Amanda@system-concepts.com)
 ### Rates
-The cost of hiring our user experience research labs starts from £750 per day (9am to 5pm, plus 20 minutes set up and end time).
+From £750 per day (9am to 5pm, plus 20 minutes set up and end time).
 ### Location
 2 Savoy Court, London, WC2R 0EZ 
 ### Map and Directions 

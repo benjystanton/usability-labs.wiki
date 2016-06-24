@@ -1,4 +1,4 @@
-# Bunnyfoot - London
+# Bunnyfoot - Oxford
 Correspondance from: [Jenan Bala](mailto:jenan@bunnyfoot.com)
 ### Location
 Harwell Innovation Centre, 173 Curie Avenue, Harwell, Oxfordshire OX11 0QG
@@ -32,6 +32,11 @@ Harwell Innovation Centre, 173 Curie Avenue, Harwell, Oxfordshire OX11 0QG
 ####Observation Room 2
 * Seating for up to 4 people with large desk space to allow for meetings
 * Viewing screen for live feed from labs 1 and/or 2
+
+####Meeting Room
+* Meetings for up to 5 people
+* Large  oor-to-ceiling white board space • Foosball table located in the room
+* Presentation display available
 
 ### Refreshment facilities
 Area for refreshments including fridge and coffee/ tea facilities
